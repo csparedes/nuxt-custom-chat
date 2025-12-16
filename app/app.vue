@@ -5,6 +5,3 @@
   </UApp>
 </template>
 
-<script setup lang="ts">
-  var variable = ref()
-</script>
