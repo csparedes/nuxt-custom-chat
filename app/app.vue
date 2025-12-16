@@ -1,6 +1,10 @@
 <template>
-  <div>
+  <UApp>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
-  </div>
+    <UButton>Click me pls!!!</UButton>
+  </UApp>
 </template>
+
+<script setup lang="ts">
+  var variable = ref()
+</script>
