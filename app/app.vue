@@ -1,7 +1,9 @@
 <template>
   <UApp>
     <NuxtRouteAnnouncer />
-    <UButton>Click me pls!!!</UButton>
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
   </UApp>
 </template>
 
